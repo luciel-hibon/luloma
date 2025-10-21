@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(main\ bg.png);
+    background-repeat: repeat;
+    background-size: auto;
+    margin: 10%;
+    color: white;
+    font-family: Punk;
+    font-size: 200%;
+    letter-spacing: 1px;
+}
+
+header {
+    background-image: url(header.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: auto;
+    height: 50%;
+}
+
+h1 {
+    font-family: Persona;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    color: rosybrown ;
+}
+
+@font-face {
+    font-family: Persona;
+    src: url(Persona5MenuFontPrototype-Regular.ttf);
+}
+
+@font-face {
+    font-family: Punk;
+    src: url(Punk\ Typewriter.otf);
+}
+
+header {
+    background-color: #880D1E;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    background-color: #880D1E;
+    border : solid white;
+    border-width: 0px 2px 0px 2px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav a {
+    color: white;
+    padding: 10px 0px 10px 0px;
+}
+
+main {
+    background-color: brown;
+    border : solid white;
+    border-width: 2px 2px 0px 2px;
+    align-items: center;
+}
+
+#texte {
+    margin: 20px 10px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+#credits {
+    text-align:center;
+    letter-spacing: 3px;
+    padding-bottom: 5%;
+}
+
+#presentations {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.musicien {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    flex-direction: row;
+    align-items: center;
+}
+
+img {
+    border: 2px solid white;
+    height: 10%;
+    width: 20%;
+    margin-right: 2%;
+}
+
+.musicien p, h1 {
+    margin: 6px;
+}
+
+.contenant {
+    display: flex;
+    flex-direction: column;
+}
+
+#inverted {
+    display: flex;
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+#inverted h1 {
+    text-align: end;
+}
+
+#inverted img {
+    margin-left: 2%;
+    margin-right: 0;
+}
+
+footer {
+    background-color: #880D1E;
+    border : solid white;
+    border-width: 2px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+/*Merch*/
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: baseline;
+}
+
+.row img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid white;
+}
+
+.article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2%;
+    width: 30%;
+}
+
+.article h1 {
+    font-size: 70%;
+    text-align: center;
+}
+
+/*Presta*/
+
+#bouton {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2%;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px;
+    border: black solid 2px;
+    font-family: Persona;
+    font-size: 80%;
+}
+
+/*Contact*/
+
+#contact-title {
+    font-size: 150%;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+
+#contact-section {
+  display: flex;
+  height: 600px;
+  background-color: brown;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+#contact-inputs {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+}
+
+#success-message {
+  display: none;
+  color: #421f14;
+  font-weight: 400;
+  font-size: 30px;
+}
+
+.inputContact[type="checkbox"]:checked ~ #contact-inputs {
+  display: none;
+}
+
+.inputContact[type="checkbox"]:checked ~ #success-message {
+  display: block;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  width: 100px;
+  height: 40px;
+  background-color: brown;
+  border: 2px solid white;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.btn:active {
+  background-color: red;
+  color: white;
+}
+
+#inputs {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  align-items: center;
+}
+
+input {
+  height: 60px;
+  width: 100%;
+  border: 2px solid white;
+  border-radius: 10px;
+  font-size: 20px;
+  background-color: black;
+  padding: 10px;
+  color: white;
+  margin-top: 10px;
+  font-family: Punk;
+  font-size: 100%;
+  letter-spacing: 2px;
+}
+
+textarea {
+  height: 250px;
+  width: 100%;
+  border-radius: 5px;
+  resize: none;
+  font-size: 20px;
+  border: 2px solid white;
+  background-color: black;
+  padding: 10px;
+  color: white;
+  margin-top: 10px;
+  font-family: Punk;
+  font-size: 100%;
+  letter-spacing: 2px;
+}
+
+#success-message {
+  font-family: persona;
+  color: white;
+  font-size: 50px;
+}
